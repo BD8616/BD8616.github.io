@@ -440,3 +440,89 @@ body{
 .certificado-card a:hover {
     color: white;
 }
+
+
+
+
+
+.skills {
+    position: relative;
+    z-index: 2;
+    width: 90%;
+    max-width: 1050px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+.skills h2 {
+    font-size: 46px;
+    color: #A855F7;
+    margin-bottom: 12px;
+}
+
+.skills-subtitle {
+    color: #bbb;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    text-align: left;
+}
+
+.skill-group {
+    padding: 25px;
+    background: rgba(255,255,255,0.035);
+    border: 1px solid rgba(138,43,226,0.35);
+    border-radius: 16px;
+    backdrop-filter: blur(12px);
+    transition: .3s ease;
+}
+
+.skill-group:hover {
+    transform: translateY(-5px);
+    border-color: #A855F7;
+    box-shadow: 0 8px 25px rgba(138,43,226,0.15);
+}
+
+.skill-group h3 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    padding: 9px 14px;
+    border-radius: 8px;
+    background: rgba(138,43,226,0.10);
+    border: 1px solid rgba(138,43,226,0.3);
+    color: #d9c1f5;
+    font-size: 14px;
+    transition: .3s;
+}
+
+.skill-tags span:hover {
+    background: rgba(138,43,226,0.25);
+    border-color: #A855F7;
+    color: white;
+}
+
+
+@media (max-width: 650px) {
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .skills h2 {
+        font-size: 36px;
+    }
+}
