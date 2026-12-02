@@ -572,3 +572,13 @@ body{
 .certificado-card a:hover {
     color: white;
 }
+
+
+.certificado-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: white;
+    margin-bottom: 15px;
+}
