@@ -526,3 +526,16 @@ body{
         font-size: 36px;
     }
 }
+
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+}
+
+.logo a {
+    display: flex;
+    align-items: center;
+}
