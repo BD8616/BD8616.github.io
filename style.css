@@ -121,13 +121,13 @@ body{
     position:relative;
     z-index:2;
     pointer-events:none;
-    min-height:80vh;
+    min-height:65vh;
     display:flex;
     flex-direction:column;
     justify-content:center;
     align-items:center;
     text-align:center;
-    padding:100px 20px 160px;
+    padding:60px 20px 80px;
 
 }
 
